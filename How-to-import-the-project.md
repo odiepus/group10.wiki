@@ -1,5 +1,6 @@
 <h1>Rules for branching and merging</h1>
 <div>
+<h2>DO NOT DELETE, RENAME OR MOVE ANY OF THE FILES</h2>
 <ol>
 <li>Whenever you pull the code, always create a new branch. This makes sure the master is always a working version</li>
 <li>Whenever you want to merge your code, create a pull request and under the assignees tab on the right side, assign the other 2 group members and create the pull request at the bottom This will let everyone know your intentions and make communication easier and also so we can review each others code before breaking everything</li>
@@ -15,5 +16,6 @@
 <ol>
 <li>Added a gitignore file because it was causing weird issues with committing. I think you may have had that issue too Hector with having to commit the folder instead of the files. The gitignore should fix it. If the problem persists then go to TeamExplorer>>Settings>>Repository Settings>> and it'll say ignore file and either say edit or Add and if its add then press add and I'll resolve it in a merge later</li>
 <li>I tried updating the file structure so the folders are in the correct locations. Please give me feedback if everything is working fine for you guys</li>
+<li>Since we are all using different versions of Visual Studio there is going to be a lot of retargeting. Never push a branch that does not build or run like you intended</li>
 </ol>
 </div>
